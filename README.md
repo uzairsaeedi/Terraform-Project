@@ -132,7 +132,7 @@ After successful deployment:
 
 **Muhammad Uzair Saeedi**  
 📍 *Cloud & DevOps Enthusiast*  
-🌐 [GitHub Profile](https://github.com/your-github-username)  
+🌐 [GitHub Profile](https://github.com/uzairsaeedi)  
 🕸️ Terraform | AWS | Kubernetes | CI/CD | Docker  
 
 ---
